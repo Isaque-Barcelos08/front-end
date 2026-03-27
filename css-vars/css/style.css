@@ -1,0 +1,16 @@
+ :root {
+            --font-family: "Arial", sans-serif;
+            --heading-font: "Georgia", serif;
+            --primary-color: #6c63ff;
+            --text-color: #2d2d2d;
+        }
+
+        body {
+            font-family: var(--font-family);
+            color: var(--text-color);
+        }
+
+        h1, h2 {
+            font-family: var(--heading-font);
+            color: var(--primary-color);
+        }
